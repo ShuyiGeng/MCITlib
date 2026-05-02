@@ -1,0 +1,12 @@
+{
+  "gpu_num": 4,
+  "previous_model": "/mnt/data/sygeng/MCITlib/checkpoints/UCIT/LLaVA/ModalPrompt/Task1_llava",
+  "output_dir": "/mnt/data/sygeng/MCITlib/checkpoints/UCIT/LLaVA/ModalPrompt/Task2_llava",
+  "prefix_len": 10,
+  "num_tasks": 6,
+  "cur_task": 2,
+  "epoch": 1,
+  "batch_size": 8,
+  "grad_acc": 1,
+  "lr": 2e-4
+}

@@ -1,0 +1,9 @@
+{
+  "train_path": "/mnt/data/sygeng/MLLM-DCL/Fin/train.json",
+  "replay_path": "/mnt/data/sygeng/MLLM-DCL/Fin/replay.json",
+  "router_path": "/mnt/data/sygeng/MLLM-DCL/Fin/router.json",
+  "test_path": "/mnt/data/sygeng/MLLM-DCL/Fin/test.json",
+  "train_folder": "/mnt/data/sygeng/MLLM-DCL/Fin",
+  "router_folder": "/mnt/data/sygeng/MLLM-DCL",
+  "test_folder": "/mnt/data/sygeng/MLLM-DCL/Fin"
+}

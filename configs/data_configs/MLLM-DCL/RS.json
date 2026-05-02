@@ -1,0 +1,6 @@
+{
+  "train_path": "/mnt/data/sygeng/MLLM-DCL/RS/train.json",
+  "test_path": "/mnt/data/sygeng/MLLM-DCL/RS/test.json",
+  "train_folder": "/mnt/data/sygeng/MLLM-DCL/RS",
+  "test_folder": "/mnt/data/sygeng/MLLM-DCL/RS"
+}

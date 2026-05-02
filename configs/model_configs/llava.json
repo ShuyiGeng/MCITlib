@@ -1,0 +1,5 @@
+{
+  "model_name": "/mnt/data_ssd/sygeng/LLaVA/llava-v1.5-7b",
+  "mm_projector": "/mnt/data_ssd/sygeng/LLaVA/llava-v1.5-7b/mm_projector.bin",
+  "vision_tower": "/mnt/data_ssd/sygeng/LLaVA/clip-vit-large-patch14-336"
+}

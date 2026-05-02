@@ -1,0 +1,9 @@
+{
+  "train_path": "/mnt/data/sygeng/UCIT/IconQA/train.json",
+  "replay_path": "/mnt/data/sygeng/UCIT/IconQA/replay.json",
+  "router_path": "/mnt/data/sygeng/UCIT/IconQA/router.json",
+  "test_path": "/mnt/data/sygeng/UCIT/IconQA/test_3000.json",
+  "train_folder": "/mnt/data/sygeng/UCIT",
+  "router_folder": "/mnt/data/sygeng/UCIT",
+  "test_folder": "/mnt/data/sygeng/UCIT"
+}
